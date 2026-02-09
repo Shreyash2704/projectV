@@ -1,0 +1,7 @@
+body {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.no-btn {
+  transition: transform 120ms ease, left 120ms ease, top 120ms ease;
+}
